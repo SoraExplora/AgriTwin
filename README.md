@@ -1,4 +1,4 @@
-# AgriTwin
+# <img src="assets/agritwin.png" width="40" height="40" alt=""> AgriTwin
 
 **Le jumeau numérique de votre vignoble**
 
@@ -35,4 +35,6 @@ GitHub Pages publie la racine de la branche `main`.
 
 ## Organisations
 
-[**3iL Ingénieurs** · Campus de Limoges, France](https://www.3il-ingenieurs.fr/campus-vie-etudiante/limoges/)
+[<img src="assets/3il-ingenieurs.svg" width="130" alt="3iL Ingénieurs">](https://www.3il-ingenieurs.fr/campus-vie-etudiante/limoges/)
+
+[Campus de Limoges, France](https://www.3il-ingenieurs.fr/campus-vie-etudiante/limoges/)
